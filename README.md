@@ -2,13 +2,13 @@
 
 How much enrollment protects reserves?
 
-[Open Nonprofit Budget Planner](https://calebunderdown.com/planner.html) · Private preview, access required
+[Open Nonprofit Budget Planner](https://calebunderdown.com/planner.html)
 
 ![Nonprofit Budget Planner overview](screenshots/overview.jpg)
 
 ## Run locally
 
-From the repository root, run `python -m http.server 8000 --bind 127.0.0.1 --directory dist` and open http://127.0.0.1:8000/. The interface uses HTML, CSS and JavaScript without a build step. Links back to the portfolio require permission.
+From the repository root, run `python -m http.server 8000 --bind 127.0.0.1 --directory dist` and open http://127.0.0.1:8000/. The interface uses HTML, CSS and JavaScript without a build step.
 
 ## Method and findings
 
